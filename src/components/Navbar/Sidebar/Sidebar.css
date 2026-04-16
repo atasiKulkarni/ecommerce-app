@@ -1,0 +1,53 @@
+.sidebarContainer {
+  background-color: white !important;
+  width: 25%;
+  height: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  z-index: 1000;
+  transition: transform 0.3s ease-in-out;
+}
+.userProfileContainer {
+  background-color: #232f3e !important;
+  padding: 10px;
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+}
+.userName {
+  color: white !important;
+  font-weight: 700 !important;
+  font-family: "Rubik";
+  font-size: 20px !important;
+  margin-left: 3px;
+}
+.profileImage {
+  width: 45px;
+  margin-left: 15px;
+}
+.menuHeading {
+  color: black !important;
+  font-size: 18px !important;
+  font-weight: 600 !important;
+  font-family: "Rubik" !important;
+}
+.menuSubHeading {
+  color: black !important;
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  font-family: "Rubik" !important;
+}
+.listContainer {
+  border-bottom: 1px solid #d5dbdb;
+  padding: 15px 20px !important;
+}
+.arrowIcon {
+  width: 20px;
+  height: 20px;
+  color: grey;
+}
+.main-sidebar {
+  z-index: 1000;
+}

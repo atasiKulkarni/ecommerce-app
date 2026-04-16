@@ -1,0 +1,226 @@
+
+/* navbar */
+.navbarSubContainer {
+  display: flex;
+  flex-grow: 1;
+}
+.navbarContainer {
+  background-color: black !important;
+}
+
+/* sub navbar */
+.menu-wrapper {
+  position: relative;
+}
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  z-index: 999; /* Ensure the overlay is above other content but below the sidebar */
+  transition: all 0.3s ease-in-out;
+}
+
+/* address */
+.navContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.locationIcon {
+  height: 30px;
+  fill: #fff;
+  stroke: #e5e5e5;
+}
+.addressContainer {
+  text-align: left;
+  line-height: 15px;
+}
+.addressText {
+  color: white;
+  font-size: 12px !important;
+  font-weight: 400 !important;
+  margin: 0px;
+  font-family: "Rubik";
+}
+.updateLocation {
+  color: white;
+  font-size: 13px;
+  margin: 0px;
+  font-weight: 700;
+  font-family: "Rubik";
+}
+.updateAddressContainer {
+  margin: 5px;
+  display: flex;
+  align-items: center;
+}
+
+/* search */
+.searchIconContainer {
+  background-color: #f3a847 !important;
+  border-top-right-radius: 5px !important;
+  border-bottom-right-radius: 5px !important;
+  border-top-left-radius: 0px !important;
+  border-bottom-left-radius: 0px !important;
+  align-items: center !important;
+  border: 1px solid transparent !important;
+  display: flex !important;
+  padding: 0 10px !important;
+}
+.searchIcon {
+  height: 25px;
+}
+.allCategoriesText {
+  color: black;
+  text-decoration: none;
+  font-size: 12px;
+}
+.allCategoryDropdown {
+  background-color: gainsboro;
+  color: black;
+  align-self: center;
+  padding: 0 10px;
+  margin-right: 15px;
+}
+.searchProductContainer {
+  margin: 0px 15px;
+  align-items: center;
+  flex-direction: row;
+  background-color: gainsboro;
+  border-radius: 5px;
+  height: 100%;
+  flex-grow: 2;
+  display: flex;
+}
+.form_container {
+  width: 100% !important;
+  display: flex;
+}
+.form-control {
+  border-radius: 0px !important;
+  background-color: white !important;
+  border: 1px solid transparent !important;
+}
+input[type="search"]::-webkit-input-placeholder {
+  color: gray;
+  font-size: 15px;
+  font-weight: 500;
+  font-family: "Rubik";
+}
+.searchMenuContainer {
+  /* margin-top: -20px !important; */
+  background-color: #393938 !important;
+  overflow-y: auto !important; 
+  padding: 5px !important;
+  margin: -25px 0 !important;
+}
+.searchMenu {
+  font-size: 13px;
+  font-weight: 500 !important;
+  font-family: "Rubik";
+  padding:2px 10px !important;
+}
+
+.searchMenu:hover {
+  background-color: #3584e0!important; /* Set your preferred background color */
+  border-radius: 5px !important;
+}
+
+/* Add a different background color for the focused item */
+.searchMenuContainer.focused {
+  background-color: #f0f0f0; /* Change background color when focused */
+  color: #007bff; /* Optional: change text color */
+}
+
+/* cart */
+.cartContainer {
+  display: flex;
+  margin: 5px 10px;
+  align-items: center;
+}
+.cartIcon {
+  width: 30px;
+  height: 30px;
+  margin-right: 5px;
+  margin-top: 3px;
+}
+.itemCount {
+  position: relative;
+}
+.numberOfItem {
+  font-size: 15px;
+  color: orange;
+  position: absolute;
+  top: -3px;
+  left: 14px;
+  font-weight: 600;
+  font-family: "Rubik";
+}
+
+/* account & list */
+.accountListContainer {
+  margin: 5px 10px;
+  line-height: 13px;
+}
+
+/* return & order */
+.returnOrdersContainer {
+  margin: 5px 10px;
+  line-height: 13px;
+}
+
+/* language */
+.languageContainer {
+  display: flex;
+  align-items: center;
+  margin: 7px 10px;
+  line-height: 13px;
+}
+
+/* common */
+.dropdownText {
+  color: white !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  font-family: "Rubik";
+  text-decoration: none;
+}
+.imageContainer {
+  height: 18px;
+  width: 20px;
+  margin-right: 5px;
+}
+.helloText {
+  color: white;
+  font-size: 12px;
+  font-weight: 400;
+  font-family: "Rubik";
+}
+.dropdownMenuItem {
+  margin-top: 150px !important;
+  background-color: white !important;
+  border: 1px solid grey !important ;
+  padding: 10px !important;
+  margin-left: -20px !important;
+}
+.dropdown-divider {
+  background-color: gray !important;
+}
+.dropdownSubContainer.dropdown:hover .dropdown-menu {
+  display: block;
+  margin-top: 0; /* To align the dropdown properly */
+} 
+
+
+
+
+
+
+
+
+
+
+
